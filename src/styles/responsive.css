@@ -1,0 +1,111 @@
+/* RTL refinements */
+[dir='rtl'] .hero__actions .btn span,
+[dir='rtl'] .final-cta .btn span { display: inline; }
+[dir='rtl'] .spec-grid,
+[dir='rtl'] .amenity-list { direction: rtl; }
+[dir='rtl'] .footer-bottom { flex-direction: column; }
+
+@media (max-width: 1180px) {
+  .main-nav { gap: 18px; }
+  .nav-link { font-size: 12.5px; }
+  .header-actions { gap: 8px; }
+  .header-user__name { display: none; }
+  .details-layout { grid-template-columns: minmax(0, 1fr) 330px; }
+  .footer-grid { gap: 32px; }
+}
+
+@media (max-width: 1024px) {
+  .property-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .city-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .benefit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .testimonial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero__content { padding-block: 80px 190px; }
+  .steps-grid { gap: 16px; }
+  .explore-layout { grid-template-columns: 240px minmax(0, 1fr); gap: 20px; }
+}
+
+@media (max-width: 900px) {
+  .main-nav { display: none; }
+  .menu-toggle { display: grid; }
+  .header-actions { margin-inline-start: auto; }
+  .header-login { display: none; }
+  .mobile-nav { display: block; border-top: 1px solid var(--line); background: #fff; box-shadow: var(--shadow-md); }
+  .mobile-nav__inner { display: flex; flex-direction: column; padding-block: 12px 20px; }
+  .mobile-nav .nav-link { padding: 11px 0; border-bottom: 1px solid var(--line); width: 100%; }
+  .mobile-nav .nav-link::after { display: none; }
+  .mobile-nav__divider { height: 1px; background: var(--line); margin-block: 8px; }
+  .nav-link--button { border: 0; background: none; text-align: start; color: var(--error); }
+  .mobile-nav__footer { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 11.5px; margin-top: 14px; }
+
+  .explore-filters-toggle { display: inline-flex; }
+  .explore-layout { grid-template-columns: 1fr; }
+  .filters-panel { display: none; position: static; }
+  .explore-layout.filters-visible .filters-panel { display: flex; }
+
+  .details-layout { grid-template-columns: 1fr; }
+  .inquiry-card { position: static; }
+  .gallery__main { height: 360px; }
+
+  .auth-card { grid-template-columns: 1fr; max-width: 540px; }
+  .auth-card__panel { display: none; }
+  .auth-card__mobile-logo { display: block; }
+  .auth-card__form { padding: 36px 30px; }
+
+  .story-grid { grid-template-columns: 1fr; gap: 30px; }
+  .contact-layout { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
+  .account-layout { grid-template-columns: 1fr; }
+  .account-sidebar { position: static; }
+  .account-nav { flex-direction: row; overflow-x: auto; }
+  .account-nav__item { white-space: nowrap; }
+  .account-nav__logout { border-top: 0; margin-top: 0; width: auto; padding: 11px 12px; border-radius: 9px; }
+  .account-sidebar__explore { display: none; }
+}
+
+@media (max-width: 680px) {
+  .container { width: min(100% - 32px, var(--container)); }
+  .section { padding-block: 64px; }
+  .section--compact { padding-block: 42px; }
+  .section__head-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .hero__content { padding-block: 68px 175px; }
+  .hero h1 { font-size: 38px; }
+  .hero__subtitle { font-size: 14.5px; }
+  .hero__stats { gap: 22px; margin-top: 38px; }
+  .hero__stats strong { font-size: 20px; }
+  .search-section { margin-top: -105px; }
+  .search-card { padding: 20px; }
+  .search-bar { grid-template-columns: 1fr; }
+  .search-bar__field { min-height: 56px; }
+  .search-bar__submit { min-height: 52px; }
+  .property-grid { grid-template-columns: 1fr; }
+  .city-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .city-card { height: 150px; }
+  .city-card__content { font-size: 14px; }
+  .steps-grid, .benefit-grid, .testimonial-grid { grid-template-columns: 1fr; }
+  .gallery__main { height: 280px; }
+  .spec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .amenity-list { grid-template-columns: 1fr; }
+  .details-heading { flex-direction: column; }
+  .details-heading__actions { width: 100%; }
+  .form-row { grid-template-columns: 1fr; }
+  .filter-row { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .footer-bottom { flex-direction: column; margin-top: 36px; }
+  .account-header { flex-direction: column; align-items: flex-start; }
+  .account-stats { grid-template-columns: 1fr; }
+  .account-two-column { grid-template-columns: 1fr; }
+  .property-grid--account { grid-template-columns: 1fr; }
+  .settings-row { flex-wrap: wrap; }
+  .settings-row .btn { margin-inline-start: 58px; }
+  .page-hero { padding-block: 46px; }
+  .demo-notice { align-items: flex-start; font-size: 11.5px; }
+}
+
+@media (max-width: 420px) {
+  .header-actions .language-switch span { display: none; }
+  .hero h1 { font-size: 33px; }
+  .hero__stats { flex-wrap: wrap; gap: 16px 22px; }
+  .auth-card__form { padding: 28px 20px; }
+  .contact-form-card { padding: 22px; }
+  .account-nav__item { font-size: 12.5px; padding-inline: 9px; }
+}
